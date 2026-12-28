@@ -9,7 +9,7 @@ Six clickable designs for the anywearindia.com home page, each with a matching s
 | `coral` | Coral, cut-out models |
 | `cream-and-peach` | Same layout as `coral` on warm, light cream, sand and peach backgrounds, full-screen hero slider |
 | `black-and-sand` | Black with cream and warm sand, square edges, full-screen hero slider, best-seller tabs, savings, reviews and questions |
-| `cream-and-terracotta` | Follows the campaign film: tees slide onto one model, a sideways product run, fabric hotspots, a shirt that opens, and a countdown, on cream and terracotta |
+| `cream-and-terracotta` | Follows the campaign film: an interactive try-on (drag tees on and off one model, clothes rail, size to bag), a sideways product run, fabric hotspots, a shirt that opens, and a countdown, on cream and terracotta |
 
 `img/` holds the photos shared by every design, so keep it next to the folders.
 
