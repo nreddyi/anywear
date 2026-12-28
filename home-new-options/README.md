@@ -1,6 +1,6 @@
 # Home page: new options
 
-Five clickable designs for the anywearindia.com home page, each with a matching shop, product pages, bag and checkout page. Open any `index.html`, or start with the overview in this folder.
+Six clickable designs for the anywearindia.com home page, each with a matching shop, product pages, bag and checkout page. Open any `index.html`, or start with the overview in this folder.
 
 | Folder | Design |
 | --- | --- |
@@ -9,6 +9,7 @@ Five clickable designs for the anywearindia.com home page, each with a matching 
 | `coral` | Coral, cut-out models |
 | `cream-and-peach` | Same layout as `coral` on warm, light cream, sand and peach backgrounds, full-screen hero slider |
 | `black-and-sand` | Black with cream and warm sand, square edges, full-screen hero slider, best-seller tabs, savings, reviews and questions |
+| `cream-and-terracotta` | Follows the campaign film: tees slide onto one model, a sideways product run, fabric hotspots, a shirt that opens, and a countdown, on cream and terracotta |
 
 `img/` holds the photos shared by every design, so keep it next to the folders.
 
