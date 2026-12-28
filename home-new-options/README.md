@@ -8,6 +8,7 @@ Four clickable designs for the anywearindia.com home page, each with a matching 
 | `4-brown-pink-teal-mix` | Deep brown, pink and a little teal, curved panels, large logo outline |
 | `5a-coral` | Coral, cut-out models |
 | `5c-black-white` | Same layout as 5a in black and white, plain backgrounds, full-screen hero slider |
+| `5d-warm-light` | Same layout as 5c on light, warm cream, sand and peach backgrounds |
 
 `img/` holds the photos shared by every design, so keep it next to the folders.
 
