@@ -9,7 +9,7 @@ Six clickable designs for the anywearindia.com home page, each with a matching s
 | `coral` | Coral, cut-out models |
 | `black-and-white` | Same layout as `coral` in black and white, plain backgrounds, full-screen hero slider |
 | `cream-and-peach` | Same layout as `black-and-white` on warm, light cream, sand and peach backgrounds |
-| `brown-and-amber` | Dark brown and amber on white and light grey, square edges, best-seller tabs, savings, reviews and questions |
+| `brown-and-amber` | Dark brown and amber on white and light grey, square edges, full-screen hero slider, best-seller tabs, savings, reviews and questions |
 
 `img/` holds the photos shared by every design, so keep it next to the folders.
 
